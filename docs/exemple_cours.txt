@@ -1,0 +1,23 @@
+Introduction à l'apprentissage automatique
+
+L'apprentissage automatique (machine learning) consiste à apprendre des règles à partir d'exemples plutôt que de les écrire à la main. Un modèle observe des données, repère des régularités, puis les utilise pour faire des prédictions sur de nouveaux cas.
+
+Types de problèmes
+
+Dans l'apprentissage supervisé, chaque exemple possède une réponse connue. Une classification prédit une catégorie, par exemple « spam » ou « non spam ». Une régression prédit une valeur numérique, par exemple le prix d'un logement. Dans l'apprentissage non supervisé, il n'y a pas de réponse : on cherche des groupes ou des structures dans les données.
+
+Séparer les données
+
+On découpe les données en un jeu d'entraînement et un jeu de test. Le modèle apprend sur le premier. Le jeu de test sert à estimer la performance sur des données jamais vues. Si on l'utilise pour régler le modèle, l'estimation devient trop optimiste.
+
+Surapprentissage
+
+Le surapprentissage (overfitting) se produit quand le modèle apprend par coeur les exemples d'entraînement, y compris leur bruit. Il obtient alors un très bon score à l'entraînement et un mauvais score au test. On le limite avec plus de données, un modèle plus simple, la régularisation ou la validation croisée.
+
+Mesurer la performance
+
+En classification, la précision indique la part des alertes qui sont justes. Le rappel indique la part des vrais positifs retrouvés par le modèle. La matrice de confusion détaille les bonnes et les mauvaises prédictions pour chaque classe.
+
+Modèles de langage
+
+Un grand modèle de langage (LLM) prédit la suite d'un texte. Il lit le texte sous forme de tokens : un token est un petit bout de texte, souvent un mot ou une partie de mot. Il peut produire une hallucination, c'est-à-dire qu'il invente une information fausse avec un ton assuré.
